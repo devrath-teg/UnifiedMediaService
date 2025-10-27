@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.istudio.demo"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.istudio.demo"
@@ -56,4 +56,14 @@ dependencies {
     androidTestImplementation(libs.androidx.ui.test.junit4)
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
+
+
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-guava:1.10.1")
+
+    implementation("androidx.media3:media3-exoplayer:1.8.0")
+    implementation("androidx.media3:media3-session:1.8.0")
+    implementation("androidx.media3:media3-ui:1.8.0")
+
+
+    implementation("androidx.core:core-ktx:1.13.1")
 }
